@@ -1,0 +1,76 @@
+:root {
+  --mau-bien-nhat: #7ec8e3;
+  --mau-bien-dam: #0a5c8a;
+  --mau-sapo: #0b3d5c;
+}
+
+body {
+  background: linear-gradient(180deg, var(--mau-bien-nhat), var(--mau-bien-dam));
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 12px;
+  font-family: Georgia, "Times New Roman", serif;
+  box-sizing: border-box;
+}
+
+.bai-viet {
+  width: 820px;
+  max-width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+h1 {
+  text-align: center;
+  color: var(--mau-sapo);
+  font-size: 26px;
+  margin: 0 0 18px;
+}
+
+.sapo {
+  background-color: var(--mau-sapo);
+  color: #FFFFFF;
+  font-style: italic;
+  padding: 14px 18px;
+  border-radius: 6px;
+  line-height: 1.6;
+}
+
+.than-bai {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+.than-bai::first-letter {
+  color: var(--mau-sapo);
+  font-size: 3rem;
+  font-weight: bold;
+  float: left;
+  line-height: 0.85;
+  padding: 0.1rem 0.4rem 0 0;
+}
+
+.anh-noi {
+  float: right;
+  width: 260px;
+  max-width: 45%;
+  border-radius: 6px;
+  margin: 0 0 14px 18px;
+}
+
+@media (max-width: 600px) {
+  .anh-noi {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 16px;
+  }
+}
